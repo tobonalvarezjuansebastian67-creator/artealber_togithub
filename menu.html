@@ -6,49 +6,59 @@
     <title>menu</title>
     <link rel="icon" href="logo.jpeg">
       <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            text-align: center;
-        }
+       body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
 
-        /* Logo */
-        .logo {
-            width: 80px;
-            margin: 15px auto;
-        }
+    /* Logo */
+    .logo {
+        display: block;
+        margin: 20px auto;
+        width: 120px; /* tamaño base */
+    }
 
-        /* Contenedor del menú */
+    /* Menú */
+    .menu {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .menu a {
+        text-decoration: none;
+    }
+
+    /* Botones */
+    .menu button {
+        font-size: 18px;
+        padding: 14px 22px;
+        border: none;
+        background: #111;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+        min-width: 140px;
+    }
+
+    /* 🔥 FUERZA tamaño GRANDE en celulares */
+    @media (max-width: 768px) {
         .menu {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap; /* clave para celular */
-            padding: 10px;
+            flex-direction: column;
+            align-items: center;
         }
 
-        /* Botones */
         .menu button {
-            font-size: 16px;
-            padding: 12px 25px;
-            border: none;
-            background: #222;
-            color: white;
-            border-radius: 6px;
-            cursor: pointer;
+            width: 90%;
+            font-size: 22px;
+            padding: 18px 0;
         }
 
-        .menu button:hover {
-            background: #444;
+        .logo {
+            width: 180px;
         }
-
-        /* Ajuste SOLO para celulares */
-        @media (max-width: 600px) {
-            .menu button {
-                width: 100%; /* botones grandes en celular */
-                font-size: 18px;
-            }
-        }
+    }
     </style>
 </head>
 <body>
@@ -83,3 +93,4 @@
 </body>
 
 </html>
+
